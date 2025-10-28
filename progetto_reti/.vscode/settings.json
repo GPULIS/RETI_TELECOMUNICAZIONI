@@ -1,0 +1,5 @@
+{
+    "python.analysis.extraPaths": [
+        "./progetto_reti/progetto"
+    ]
+}
